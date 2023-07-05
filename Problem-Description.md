@@ -9,8 +9,8 @@ Specifically, each measurement has the following fields:
 <li>time measured (presented in hh:mm format)</li>
 <li>systolic pressure in mm Hg (non-negative integer)</li>
 <li>diastolic pressure in mm Hg (non-negative integer)</li>
-• heart rate in beats per minute (non-negative integer)</li>
-• comment (textual, up to 20 characters)</li>
+<li> heart rate in beats per minute (non-negative integer)</li>
+<li> comment (textual, up to 20 characters)</li>
 
 
 
@@ -18,19 +18,20 @@ Only the comment field may be left blank for a measurement.
 
 
 The app should allow the user to:
-• show a list of measurements
-• add a new measurement (which always appends to the bottom end of the list)
-• view and edit the details of an existing measurement
-• delete a measurement
-• see unusual blood pressures highlighted or flagged.
+<li> show a list of measurements</li>
+<li> add a new measurement (which always appends to the bottom end of the list)</li>
+<li> view and edit the details of an existing measurement</li>
+<li> delete a measurement</li>
+<li> see unusual blood pressures highlighted or flagged.</li>
 
-Normal pressures are systolic between 90 and 140 and diastolic between 60 and 90.The list need not show all the information for a measurement if space is limited. Minimally, each record
-in the list should show the date, systolic pressure, diastolic pressure, and heart rate.
-The app must assist the user in proper data entry. For example, use appropriate user interface
-controls to enforce particular data types and avoid illegal values.
-The app must be persistent. That is, exiting and fully stopping the app should not lose data. 
-Therefore,you need to store the data offline or online.
-You can use a splash screen to decorate your app.
+<p>Normal pressures are systolic between 90 and 140 and diastolic between 60 and 90.The list need not show all the information for a measurement if space is limited. </p>
+<p>Minimally, each record
+in the list should show the date, systolic pressure, diastolic pressure, and heart rate.</p>
+<p>The app must assist the user in proper data entry. For example, use appropriate user interface
+controls to enforce particular data types and avoid illegal values.</p>
+<p>The app must be persistent. That is, exiting and fully stopping the app should not lose data. </p>
+<p>Therefore,you need to store the data offline or online.</p>
+<p>You can use a splash screen to decorate your app.</p>
 
 
 
