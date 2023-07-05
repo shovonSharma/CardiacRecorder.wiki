@@ -4,15 +4,15 @@ CardiacRecorder.
 </p>
 
 Specifically, each measurement has the following fields:
-<li>
-• date measured (presented in dd-mm-yyyy format)
-• time measured (presented in hh:mm format)
-• systolic pressure in mm Hg (non-negative integer)
-• diastolic pressure in mm Hg (non-negative integer)
-• heart rate in beats per minute (non-negative integer)
-• comment (textual, up to 20 characters)
 
-</li>
+<li>date measured (presented in dd-mm-yyyy format)</li>
+<li>time measured (presented in hh:mm format)</li>
+<li>systolic pressure in mm Hg (non-negative integer)</li>
+<li>diastolic pressure in mm Hg (non-negative integer)</li>
+• heart rate in beats per minute (non-negative integer)</li>
+• comment (textual, up to 20 characters)</li>
+
+
 
 Only the comment field may be left blank for a measurement.
 
