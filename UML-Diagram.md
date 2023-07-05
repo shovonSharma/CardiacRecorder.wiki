@@ -1,1 +1,1 @@
-![GitHub Logo](https://github.githubassets.com/images/modules/logos_page/Octocat.png)
+![GitHub Logo](https://github.com/shovonSharma/CardiacDoctor/blob/main/uml.jpeg)
