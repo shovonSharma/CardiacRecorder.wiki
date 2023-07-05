@@ -1,14 +1,18 @@
-Consider the situation of someone who needs to monitor their blood pressure and heart rate data.
+<p>Consider the situation of someone who needs to monitor their blood pressure and heart rate data.
 Make a simple, attractive, intuitive, Android mobile app to track this data. Let us call this app:
 CardiacRecorder.
+</p>
 
 Specifically, each measurement has the following fields:
+<li>
 • date measured (presented in dd-mm-yyyy format)
 • time measured (presented in hh:mm format)
 • systolic pressure in mm Hg (non-negative integer)
 • diastolic pressure in mm Hg (non-negative integer)
 • heart rate in beats per minute (non-negative integer)
 • comment (textual, up to 20 characters)
+
+</li>
 
 Only the comment field may be left blank for a measurement.
 
