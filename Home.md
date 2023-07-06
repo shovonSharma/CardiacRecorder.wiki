@@ -12,10 +12,7 @@ Welcome to the Cardio Doctor wiki!
   </tr>
 </table>
 
-
-
-
-##project parts
+<h4>project parts</h4>
 
 <li>Project Problem Description</li>
 <li>Design splash screen and page layouts</li>
