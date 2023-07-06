@@ -12,3 +12,17 @@ Welcome to the Cardio Doctor wiki!
   </tr>
 </table>
 
+
+
+
+##project parts
+
+<li>Project Problem Description</li>
+<li>Design splash screen and page layouts</li>
+<li>setup database(sqlite)</li>
+<li>perform UI test</li>
+<li>perform Unit test</li>
+<li>Ui mockup</li>
+<li>story boarding</li>
+<li>UML diagram</li>
+<li>ui test,unit test and app video</li>
