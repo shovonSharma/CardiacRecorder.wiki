@@ -1,10 +1,17 @@
-| Nakib Ahsan     | Shovon Sharma   |
-|-----------------|-----------------|
-| App:Splash Screen,                     |  App :
-                                         Sql lite database, Homepage RecycleView with its adapter, Add data and Delete data Manager |
-  Homepage & RecycleView layout design,
- Edit data manager and Recycle Class |           
-| Row 2, Column 1 | Row 2, Column 2 |
-| Row 3, Column 1 | Row 3, Column 2 |
-| Row 4, Column 1 | Row 4, Column 2 |
-| Row 5, Column 1 | Row 5, Column 2 |
+| Task                                   | Done by     | 
+|----------------------------------------|-------------|
+| App: Splash Screen                     | Nakib       |        
+| App: Homepage & RecycleView layout     | Nakib       |        
+| App: Edit data manager and RecycleClass| Nakib       |        
+| App: Sql lite database                 | Shovon      |        
+| App: Homepage RecycleView & Adapter    | Shovon      |        
+| App: Add data and Delete data Manager  | Shovon      |        
+| Mockup Design                          |  Nakib      |        
+| UML Design                             |  Nakib      |        
+| UI Testing                             |  Nakib      |        
+| Unit Testing                           |  Shovon     |        
+| Java Doc                               |  Nakib      |        
+| Readme                                 |  Shovon     |        
+| Demo, UI Test, Unit Test Videos        |  Shovon     |                
+| Github Wiki                            |  Shovon     |        
+  
